@@ -1,0 +1,2 @@
+UAT: uipath-onboarding-bot STAGE
+Status: PENDING APPROVAL
